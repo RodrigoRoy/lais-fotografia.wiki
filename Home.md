@@ -1,0 +1,3 @@
+El [Laboratorio Audiovisual de Investigación Social](http://lais.mora.edu.mx/) (LAIS) del Instituto Mora es un espacio colectivo e interdisciplinario dedicado a la investigación social con imágenes para incorporarlas como fuentes primarias, ya sea procedentes de archivo o generadas desde la misma investigación y como medio de divulgación de las investigaciones sociales. Como parte de este trabajo fomentamos el desarrollo de mecanismos de acceso libre al patrimonio imagético y de procesamiento de datos calográficos.
+
+Este proyecto aplica la forma de catalogación desarrollada en el LAIS, basada en la **norma ISAD(G)**, para facilitar la tarea de descripción, organización y puesta en acceso de material fotográfico.
