@@ -21,6 +21,8 @@ Las siguientes instrucciones aplican para la línea de comandos.
    - **Frase privada de seguridad** Contraseña de cifrado para información sensible
    - **Puerto de red** Cualquier puerto disponible para exponer el sistema
 
+![Peek 2022-09-09 12-30](https://user-images.githubusercontent.com/12307592/189444030-7673c2be-0b4c-4846-93e2-35ce4356c0fb.gif)
+
 # Ejecución
 
 El sistema debe ejecutarse como un proceso de NodeJs. El siguiente comando mantiene activo dicho proceso:
@@ -31,3 +33,4 @@ Pero el comando anterior puede bloquear la terminal, una mejor alternativa es us
 ```
 forever start server.js
 ```
+![Peek 2022-09-09 12-41](https://user-images.githubusercontent.com/12307592/189444085-dcf9a81c-8880-4b9e-81c0-e2ea327b5ff3.gif)
