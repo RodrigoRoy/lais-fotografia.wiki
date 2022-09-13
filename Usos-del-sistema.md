@@ -65,3 +65,16 @@ Las siguientes operaciones solo aplican a usuarios con permisos para crear, edit
 3. La unidad documental se borrará de inmediato
 
 ![Screenshot from 2022-09-12 19-29-51](https://user-images.githubusercontent.com/12307592/189781790-f74a8fd4-d9fa-4ba5-9612-103a73355757.png)
+
+# Búsquedas
+
+En la parte superior de la pantalla está disponible un cuadro de búsqueda. Al escribir y presionar la tecla *Enter* o clic en el icono de lupa, se mostrarán los resultados más relevantes.
+
+![Screenshot from 2022-09-12 19-38-44](https://user-images.githubusercontent.com/12307592/189783041-d13851fb-9d19-4fe9-80f0-c9991dfb1316.png)
+
+## Opciones de búsqueda
+
+Clic el botón **Opciones de búsqueda** después de realizar una búsqueda para obtener resultados precisos según los siguientes criterios:
+- Contenga todas las palabras
+- Contenga una palabra o frase exacta
+- No contenga ninguna de las palabras
