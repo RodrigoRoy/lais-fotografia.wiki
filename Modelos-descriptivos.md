@@ -1,0 +1,106 @@
+# Propuesta
+
+Las siguientes descripciones se basan en los lineamientos para la descripcion de fotografías elaborada por el Laboratorio Audiovisual de Investigación Social desde 2011.
+
+# Conjunto documental
+
+- Área de identificacion
+    - Codigo de referencia
+    - Institucion
+    - Título
+    - Fecha
+    - Lugar descrito
+    - Productor
+    - Autores
+    - Nivel de descripción
+    - Cantidad
+    - Soporte
+- Área de contexto
+    - Historia institucional o biográfica
+    - Historia del archivo de procedencia
+    - Forma de ingreso
+- Área de estructura y contenido
+    - Alcance y contenido
+    - Valoracion, selección y eliminación
+    - Nuevos ingresos
+    - Organización
+- Área de condiciones de acceso
+    - Condiciones de acceso
+    - Condiciones de reproducción
+    - Características físicas
+    - Estado de conservación
+- Documentación asociada
+    - Serie fotográfica de igual manufactura
+    - Registros base
+    - Reprografías
+    - Grabados relacionados
+- Área de publicaciones
+    - Publicación
+    - Exposición
+- Área de notas
+    - Notas
+- Área de control de la descripción
+    - Documentalistas
+    - Reglas y normas
+    - Actualizacion de la descripción
+
+# Unidad documental
+
+- Área de identificación
+    - Código de referencia
+    - Referencia de procedencia
+    - Título
+        - Archivo de procedencia
+        - Inscrito
+        - Desde otro objeto
+    - Fecha
+        - Exacta
+        - Periodo
+        - Aproximada
+- Área de estructura y contenido
+    - Estructura formal
+    - Encuadre
+        - Orientación
+        - Plano
+        - Ángulo de la cámara
+        - Nivel de la cámara
+        - Tipo de cámara
+        - Edición de la imagen
+    - Descripción
+    - Tomada desde
+    - Tomada hacia
+    - Lugar descrito
+- Área de características físicas
+    - Tipo
+    - Soporte primario
+        - Materiales
+        - Dimensión
+        - Inscripciones
+            - Transcripción
+            - Ubicación
+    - Soporte secundario
+        - Materiales
+        - Dimensión
+        - Inscripciones
+            - Transcripción
+            - Ubicación
+    - Sellos
+        - Transcripción
+        - Ubicación
+- Área de documentación asociada
+    - Fotografía del mismo negativo
+    - Fotografía base
+    - Reprografía
+    - Fotografía de la misma secuencia
+    - Fotografía consecutiva
+    - Fotografía consecutiva de otra cámara
+    - Fotografía con encuadre similar
+    - Grabado relacionado
+- Área de publicaciones
+    - Publicación
+    - Exposición
+- Área de notas
+    - Notas
+- Área de control de la descripción
+    - Documentalistas
+    - Actualización de la descripción
