@@ -42,3 +42,19 @@ module.exports = {
 }
 ```
 :warning: Modificar las propiedades `db` y `jwt` pueden causar que el sistema deje de funcionar. 
+
+## Cambiar colores
+
+El sistema de colores sigue las convenciones establecidas en [Material Design](https://material.io/design/color/the-color-system.html) y puede modificarse en el archivo `public/angular/app.js`:
+
+```js
+// Tema claro
+$mdThemingProvider.theme('light').primaryPalette('pink').accentPalette('pink').warnPalette('red').backgroundPalette('grey');
+
+// Tema oscuro
+$mdThemingProvider.theme('dark').primaryPalette('pink').accentPalette('pink').warnPalette('red').backgroundPalette('grey');
+
+// Tema personalizado
+$mdThemingProvider.theme('my-theme').primaryPalette('red').accentPalette('grey').warnPalette('red').backgroundPalette('grey').dark();
+```
+Mas detalles en la [documentación de AngularJS Material](https://material.angularjs.org/latest/Theming/03_configuring_a_theme)
